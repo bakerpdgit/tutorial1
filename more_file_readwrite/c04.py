@@ -1,4 +1,4 @@
-# complete this code to add three more names to the file
+# complete this code to add three more names to the hidden file
 PREFIX = "\n"
 file = o___("names.txt", "_")
 for count in range(3):
