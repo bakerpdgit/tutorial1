@@ -86,7 +86,8 @@
             "additionalFiles": [
                 {
                     "filename": "rainfall.csv",
-                    "visible": true
+                    "visible": true,
+                    "readOnly": true
                 }
             ]
         }

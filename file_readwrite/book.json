@@ -11,7 +11,8 @@
             "additionalFiles": [
                 {
                     "filename": "friends.txt",
-                    "visible": true
+                    "visible": true,
+                    "readOnly": true
                 }
             ]
         },
