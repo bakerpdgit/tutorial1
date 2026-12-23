@@ -1,9 +1,16 @@
-def say_greeting(name):
-  print(f"Hi {name}")
-  
+# CONSTANTS
+LAYOUT = "Hi {}"
+
+# GLOBAL VARIABLES
 names = []
-for _ in range(3):
-  names.append(input("next name: "))
-	
+
+# SUBPROGRAMS
+def say_greeting(p_name):
+    print(LAYOUT.format(p_name))
+
+# MAIN
+for count in range(3):
+    names.append(input("next name: "))
+
 for name in names:
-  ____________(____)
+    ____(____)

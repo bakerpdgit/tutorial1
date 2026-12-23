@@ -1,6 +1,10 @@
-rainy_kit = ['hat', 'coat', 'umbrella', 'cagool']
+# CONSTANTS
+LAYOUT = "...{}s"
 
-print("it is raining, please can you all get your...")
+# GLOBAL VARIABLES
+rainy_kit = ["hat", "coat", "umbrella", "cagoule"]
 
+# MAIN
+print("it is raining, please can you all get your")
 for word in rainy_kit:
-  print("{}s".format(word), end="...")
+    print(LAYOUT.format(word))

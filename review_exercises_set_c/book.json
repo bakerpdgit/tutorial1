@@ -1,5 +1,5 @@
 {
-	"name": "Review exercises set C",
+    "name": "Review exercises set C",
     "id": "resc",
     "children": [
         {
@@ -10,9 +10,17 @@
             "tests": [
                 {
                     "in": "2",
-                    "out": ".*2\n4\n16\n256\n65536"
+                    "out": ".*: 2\n4\n16\n256\n65536"
+                },
+                {
+                    "in": "1000",
+                    "out": ".*: 1000\n1000000"
                 }
-			]	
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "rescc02",
@@ -22,9 +30,13 @@
             "tests": [
                 {
                     "in": "",
-                    "out": ".*1\n1\n2\n3\n5\n8\n13\n21\n34"
+                    "out": "1\n1\n2\n3\n5\n8\n13\n21\n34"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "rescc03",
@@ -35,8 +47,16 @@
                 {
                     "in": "a\nb\nc\nstop",
                     "out": ".*hello\n.*helloo\n.*hellooo\n.*helloooo\n.*"
+                },
+                {
+                    "in": "stop",
+                    "out": "hello\n.*"
                 }
-			]	
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "rescc04",
@@ -48,8 +68,11 @@
                     "in": "Aaa\nNN\nnn\nN0\nNd",
                     "out": ".*try again...\n.*try again...\n.*try again...\n.*try again...\n.*accepted"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

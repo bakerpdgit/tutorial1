@@ -1,6 +1,14 @@
-num1 = input("whole number 1? ")
-num2 = input("whole number 2? ")
-result1 = num1 + num2
-print("adding before converting gives", result1)
-result2 = int(num1) + int(num2)
-print("adding after converting gives", result2)
+# GLOBAL VARIABLES
+text1 = ""
+text2 = ""
+joined = ""
+total = 0
+
+# MAIN
+text1 = input("whole number 1? ")
+text2 = input("whole number 2? ")
+joined = text1 + text2
+print("adding before converting gives", joined)
+total = int(text1) + int(text2)
+print("adding after converting gives", total)
+print("the total is " + str(total))

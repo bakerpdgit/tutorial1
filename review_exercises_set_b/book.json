@@ -1,5 +1,5 @@
 {
-	"name": "Review exercises set B",
+    "name": "Review exercises set B",
     "id": "resb",
     "children": [
         {
@@ -15,8 +15,12 @@
                 {
                     "in": "no",
                     "out": ".*hands-up not hands-out please!"
-                }				
-            ]
+                }
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resbc02",
@@ -26,17 +30,37 @@
             "tests": [
                 {
                     "in": "5\n6",
-                    "out": ".*consecutive"
+                    "out": [
+                        {
+                            "pattern": "consecutive\\s*$"
+                        },
+                        {
+                            "typ": "-",
+                            "pattern": "not consecutive"
+                        }
+                    ]
                 },
                 {
                     "in": "8\n7",
-                    "out": ".*consecutive"
+                    "out": [
+                        {
+                            "pattern": "consecutive\\s*$"
+                        },
+                        {
+                            "typ": "-",
+                            "pattern": "not consecutive"
+                        }
+                    ]
                 },
                 {
                     "in": "12\n10",
                     "out": ".*not consecutive"
-                }				
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resbc03",
@@ -60,7 +84,7 @@
                     "in": "THURSDAY",
                     "out": ".*tomorrow is Friday"
                 },
-				                {
+                {
                     "in": "FRIDAY",
                     "out": ".*tomorrow is Saturday"
                 },
@@ -68,15 +92,19 @@
                     "in": "SATURDAY",
                     "out": ".*tomorrow is Sunday"
                 },
-				                {
+                {
                     "in": "SUNDAY",
                     "out": ".*tomorrow is Monday"
                 },
                 {
                     "in": "January",
                     "out": ".*I don't know that day"
-                }				
-            ]
+                }
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resbc04",
@@ -95,8 +123,16 @@
                 {
                     "in": "the QUICK brown FOX jumped OVER the LAZY dog",
                     "out": ".*right"
-                }				
-            ]
-        }	
+                },
+                {
+                    "in": "facetios",
+                    "out": ".*wrong"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

@@ -1,14 +1,18 @@
+# LIBRARY IMPORTS
 import math
 
-a = 177
-b = 100
+# CONSTANTS
+APPROXIMATION = 177 / 100
+LAYOUT = "so the percentage error is {:.2f}%"
 
-print("some people use {}/{} as an approximation to the square root of pi".format(a, b))
+# GLOBAL VARIABLES
+root = 0.0
+error = 0.0
 
-calc = math.sqrt(math.pi)
+# MAIN
+print("some people use this for the square root of pi:", APPROXIMATION)
+root = math.sqrt(math.pi)
+print("but a better approximation is", root)
 
-print("but a better approximation is", calc)
-
-percent_error = (a/b - calc) / calc * 100
-
-print("so the percentage error is {0:.2f}% to 2dp".format(percent_error))
+error = (APPROXIMATION - root) / root * 100
+print(LAYOUT.format(error))

@@ -1,5 +1,17 @@
-letter_num = ord(input("enter initial uppercase letter: ")) - ord("A")
-to_add = int(input("number of letters to add on? "))
-letter_num += to_add
-letter_num = letter_num % 26 
-print(chr(letter_num + ord("A")))
+# CONSTANTS
+ALPHABET_SIZE = 26
+
+# GLOBAL VARIABLES
+letter = ""
+position = 0
+places = 0
+
+# MAIN
+letter = input("enter an upper case letter: ")
+places = int(input("number of places to add on? "))
+
+# change to a position from 0 to 25, add on and wrap around
+position = ord(letter) - ord("A")
+position = (position + places) % ALPHABET_SIZE
+
+print(chr(position + ord("A")))

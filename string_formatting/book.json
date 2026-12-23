@@ -1,5 +1,5 @@
 {
-	"name": "String formatting",
+    "name": "String formatting",
     "id": "sf",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "sfc02",
@@ -18,15 +18,23 @@
                 {
                     "in": "7",
                     "out": ".*that's great but I'd be more impressed if it was bigger than 70 next time"
+                },
+                {
+                    "in": "12",
+                    "out": ".*that's great but I'd be more impressed if it was bigger than 120 next time"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "sfc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "sfc04",
@@ -37,8 +45,12 @@
                 {
                     "in": "@\n~",
                     "out": ".*@@@\n@@@\n~~~\n~~~\n~~~\n~~~\n~~~\n~~~\n~~~\n~~~\n@@@\n@@@"
-                }				
-            ]
-        }	
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

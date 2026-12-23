@@ -1,9 +1,18 @@
-game = input("enter a list of names e.g. Jenny,Phil,Mark with no spaces: ")
-names = game.split(",")
+# CONSTANTS
+LAYOUT = "after {} has had a go, the order will be {}"
 
-next_player = names[_]
-del names[_]
-names.append(___________)
+# GLOBAL VARIABLES
+line = ""
+names = []
+next_player = ""
 
-MESSAGE = "after {0} has had a go, the order will be {1}"
-print(MESSAGE.format(___________, names))
+# MAIN
+line = input("enter a list of names e.g. Jenny,Phil,Mark with no spaces: ")
+names = line.split(",")
+
+# move the first player to the end
+next_player = names[____]
+del names[____]
+names.append(____)
+
+print(LAYOUT.format(____, names))

@@ -1,8 +1,17 @@
+# GLOBAL VARIABLES
 colours = []
-colA = input("enter your favourite colour: ")
-colours.ap____(colA)
-colB = input("enter your worst colour: ")
+best = ""
+worst = ""
+neutral = ""
+
+# MAIN
+best = input("enter your favourite colour: ")
+colours.ap____(best)
+
+worst = input("enter your worst colour: ")
 colours.ap____(____)
-colC = input("finally enter a neutral colour i.e. which you don't mind: ")
-colours.in___(_, colC)
+
+neutral = input("finally enter a colour which you don't mind: ")
+colours.in____(____, neutral)
+
 print("your ordered colours list is", colours)

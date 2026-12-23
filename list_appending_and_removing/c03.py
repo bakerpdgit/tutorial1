@@ -1,6 +1,11 @@
-furniture = ['chair', 'bed', 'sofa', 'cupboard']
+# GLOBAL VARIABLES
+furniture = ["chair", "bed", "sofa", "cupboard"]
+rejected = list()
 
-# remove the sofa (from index 2)
+# MAIN
+# move the sofa (index 2) to the rejected list
+rejected.append(furniture[2])
 del furniture[2]
 
-print("the sofa was too pricey so we'll just take the following:", furniture)
+print("too expensive:", rejected)
+print("so we'll just take the following:", furniture)

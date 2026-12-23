@@ -1,2 +1,3 @@
-for num in _____________
-  print(___)
+# MAIN
+for num in ____:
+    print(____)

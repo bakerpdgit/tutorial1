@@ -1,5 +1,5 @@
 {
-	"name": "Mod and int division operators",
+    "name": "Mod and int division operators",
     "id": "maido",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "maidoc02",
@@ -18,15 +18,23 @@
                 {
                     "in": "131",
                     "out": ".*that weight is 9 stone and 5 lbs"
+                },
+                {
+                    "in": "140",
+                    "out": ".*that weight is 10 stone and 0 lbs"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "maidoc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "maidoc04",
@@ -37,8 +45,16 @@
                 {
                     "in": "5\n6\n0",
                     "out": ".*The current day is now WED\n.*The current day is now MON\n.*The current day is now SUN\n.*"
+                },
+                {
+                    "in": "100\n0",
+                    "out": ".*The current day is now WED\n.*The current day is now FRI\n.*"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

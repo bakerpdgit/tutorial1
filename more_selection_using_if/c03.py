@@ -1,11 +1,15 @@
+# GLOBAL VARIABLES
+num = 0
+
+# MAIN
 num = int(input("enter a whole number: "))
 if num < 10:
-  print("very small")
+    print("very small")
 elif num < 20:
-  print("middling I suppose")
+    print("middling I suppose")
 elif num < 30:
-  print("getting there")
+    print("getting there")
 else:
-  print("now you're talking!")
-	
+    print("now you're talking!")
+
 print("now go and have a rest...")

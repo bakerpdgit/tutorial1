@@ -1,11 +1,13 @@
-word = input("enter a word: ")
+# GLOBAL VARIABLES
+word = ""
+x_index = 0
 
-x_index = word.find(___)
+# MAIN
+word = input("enter a word: ")
+x_index = word.find(____)
 
 print("the next letter after your first x is")
-
-if x_index == __ or x_index == len(____) - 1:
-  print("impossible")
+if (x_index == ____) or (x_index == len(____) - 1):
+    print("impossible")
 else:
-  next_index = _______ + _
-  print(word[__________])
+    print(word[____])

@@ -1,8 +1,13 @@
-word = input("enter a mix of characters a-z, A-Z, digits and symbols: ")
+# GLOBAL VARIABLES
+text = ""
 result = ""
 
-for ch in ____:
-  if ch.isalpha():
-    result += __
+# MAIN
+text = input("enter a mix of letters, digits and symbols: ")
 
-print(______)
+# only add the characters that are letters to the result
+for character in ____:
+    if character.isalpha():
+        result = result + ____
+
+print(____)

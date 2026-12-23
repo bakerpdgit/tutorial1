@@ -1,10 +1,13 @@
-word = input("enter a sentence containing and at least twice: ").lower()
+# CONSTANTS
 MATCH = "and"
 
-find1 = word.f___(MATCH)
+# GLOBAL VARIABLES
+sentence = ""
+first = 0
+second = 0
 
-# replace the word only the FIRST time it occurs
-word = word.replace(MATCH, "---", 1) 
-
-find2 = word.f___(_____)
-print("the second time and occurs is at index", find2)
+# MAIN
+sentence = input("enter a sentence containing and at least twice: ").lower()
+first = sentence.____(MATCH)
+second = sentence.find(____, ____)
+print("the second time and occurs is at index", ____)

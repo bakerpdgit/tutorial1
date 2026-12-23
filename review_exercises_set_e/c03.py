@@ -1,13 +1,17 @@
+# CONSTANTS
 BUY = 96
 SELL = 128
+LAYOUT = "Converting {} British pounds will give {} Indian rupees " + \
+    "but converting {} rupees back at the end of the holiday " + \
+    "would only give {} pounds because we have different BUY/SELL rates"
 
-MESSAGE = "Converting {_} British pounds will give {1} Indian rupees " + \
-"but converting {1} rupees back at the end of the holiday " + \
-"would only give {_} pounds because we have different BUY/SELL rates"
+# GLOBAL VARIABLES
+pounds = 0
+rupees = 0
+pounds_back = 0
 
-amount = int(input("enter number of pounds to convert: "))
-result = MESSAGE.format(______, amount * BUY, amount * BUY // SELL)
-
-print(result)
-
- 
+# MAIN
+pounds = int(input("enter number of pounds to convert: "))
+rupees = pounds * ____
+pounds_back = ____
+print(LAYOUT.format(pounds, ____, ____, pounds_back))

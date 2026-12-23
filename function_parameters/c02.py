@@ -1,14 +1,26 @@
-def say_hello(greeting_type, name):
-  layout = "unknown greeting type"
-  if greeting_type.lower() == "formal":
-    layout = "Dear {0}"
-  elif greeting_type.lower() == "informal":
-    layout = "Hiya {0}"        
-    
-  return layout.format(name)
+# CONSTANTS
+FORMAL_LAYOUT = "Dear {}"
+INFORMAL_LAYOUT = "Hiya {}"
 
-firstname = input("enter your firstname: ")
+# GLOBAL VARIABLES
+first_name = ""
+choice = ""
+message = ""
+
+# SUBPROGRAMS
+def say_hello(p_type, p_name):
+    # local variables
+    greeting = "unknown greeting type"
+
+    if p_type.lower() == "formal":
+        greeting = FORMAL_LAYOUT.format(p_name)
+    elif p_type.lower() == "informal":
+        greeting = INFORMAL_LAYOUT.format(____)
+
+    return greeting
+
+# MAIN
+first_name = input("enter your first name: ")
 choice = input("enter your greeting type - formal or informal: ")
-
-message = say_hello(____, _________)
-print(_______)
+message = say_hello(____, ____)
+print(____)

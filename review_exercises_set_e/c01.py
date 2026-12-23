@@ -1,4 +1,11 @@
+# CONSTANTS
+LAYOUT = "an anagram is {}{}{}{}{}"
+
+# GLOBAL VARIABLES
+word = ""
+letters = []
+
+# MAIN
 word = input("enter a five letter word: ")
 letters = list(word)
-result = letters[2] + letters[_] + letters[_] + letters[_] + letters[_]
-print(f"an anagram is {result}")
+print(LAYOUT.format(letters[2], letters[____], letters[____], letters[____], letters[____]))

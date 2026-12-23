@@ -1,4 +1,6 @@
+# GLOBAL VARIABLES
 word = "CATTLE"
 
-for i in range(0, len(word), 1):
-  print("At position", i, "the character is", word[i])
+# MAIN
+for index in range(len(word)):
+    print("At position", index, "the character is", word[index])

@@ -1,5 +1,9 @@
-txt = "x"
-while len(txt) <= 5:
-  print(txt)
-  txt = txt + "x"
+# GLOBAL VARIABLES
+text = "x"
+
+# MAIN
+while len(text) <= 5:
+    print(text)
+    text = text + "x"
+
 print("done")

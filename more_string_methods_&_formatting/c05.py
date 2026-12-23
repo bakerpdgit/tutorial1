@@ -1,8 +1,16 @@
-a = int(input("enter whole number a: "))
-b = ___(input("enter whole number b: "))
+# CONSTANTS
+HEADER = "+----------+"
+LAYOUT = "|{:____}|"
 
-result = a / _
+# GLOBAL VARIABLES
+num1 = 0
+num2 = 0
+result = 0.0
 
-print("+----------+")
-print("|{0:______}|".format(______))
-print("+----------+")
+# MAIN
+num1 = int(input("enter whole number 1: "))
+num2 = ____(input("enter whole number 2: "))
+result = num1 / ____
+print(HEADER)
+print(LAYOUT.format(____))
+print(HEADER)

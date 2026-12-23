@@ -1,5 +1,5 @@
 {
-	"name": "Validating input",
+    "name": "Validating input",
     "id": "vi",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "vic02",
@@ -18,15 +18,23 @@
                 {
                     "in": "3\n!\nR\nf",
                     "out": ".*error, please try again...\n.*error, please try again...\n.*error, please try again...\n.*code accepted"
+                },
+                {
+                    "in": "ab\nb",
+                    "out": ".*error, please try again...\n.*code accepted"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "vic03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "vic04",
@@ -37,8 +45,23 @@
                 {
                     "in": "QWE4\n!QWE4\nBLA23",
                     "out": ".*invalid code, try again...\n.*invalid code, try again...\n.*we will give a rise to employee BLA23"
+                },
+                {
+                    "in": "smi17",
+                    "out": ".*we will give a rise to employee SMI17"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "vic05",
+            "name": "Ex. 5 (example, beyond PLS)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "isExample": "True"
+        }
     ]
 }

@@ -1,5 +1,5 @@
 {
-	"name": "Starting with functions using def",
+    "name": "Starting with functions using def",
     "id": "swfud",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "swfudc02",
@@ -19,14 +19,18 @@
                     "in": "",
                     "out": "+------------+\n|    Jane    |\n+~~~~~~~~~~~~+\n|   Craig    |\n+~~~~~~~~~~~~+\n|  Margaret  |\n+~~~~~~~~~~~~+\n|  Jonathan  |\n+------------+"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "swfudc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "swfudc04",
@@ -37,10 +41,16 @@
                 {
                     "in": "\nEmily\nJane",
                     "out": ".*invalid, please try again...\n.*I shall call you Emily-Jane"
+                },
+                {
+                    "in": "Mary\nAnn",
+                    "out": ".*I shall call you Mary-Ann"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-
-

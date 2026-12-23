@@ -1,12 +1,16 @@
-letters = input("enter comma-separated letters: ").split(",")
+# GLOBAL VARIABLES
+letters = []
 count = 0
 
-for index in range(___(letters)):
-  letter = letters[_____]
-  if l_____ == "x":
-    if index == len(letters) - 1: # last letter
-      count += _
-    elif letters[index + 1] != "_"):
-      count += _
+# MAIN
+letters = input("enter comma-separated letters: ").split(",")
+
+for index in range(____(letters)):
+    if letters[____] == "x":
+        if index == len(letters) - 1:
+            # this is the last letter, so nothing follows it
+            count = count + ____
+        elif letters[index + 1] != ____:
+            count = count + 1
 
 print(count)

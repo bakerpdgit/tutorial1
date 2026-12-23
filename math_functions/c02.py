@@ -1,19 +1,23 @@
+# LIBRARY IMPORTS
 import math
 
-nums = input("enter comma separated decimals: ").split(",")
-round_choice = input("choose 1) ceil, 2) floor, 3) round 0dp: ")
-
+# GLOBAL VARIABLES
+items = []
+choice = ""
+num = 0.0
 total = 0
 
-for num in ____:
+# MAIN
+items = input("enter comma separated decimals: ").split(",")
+choice = input("choose 1) ceil, 2) floor, 3) round 0dp: ")
 
-  val = float(___)
-  
-  if round_choice == "1":
-    total += math.____(val)
-  elif round_choice == "2":
-    total += math.____(val)
-  else:
-    total += int(_____(val, __))
+for item in ____:
+    num = float(____)
+    if choice == "1":
+        total = total + math.____(num)
+    elif choice == "2":
+        total = total + math.____(num)
+    else:
+        total = total + int(____(num, ____))
 
 print(total)

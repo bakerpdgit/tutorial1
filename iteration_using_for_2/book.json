@@ -1,5 +1,5 @@
 {
-	"name": "Iteration using for part 2",
+    "name": "Iteration using for part 2",
     "id": "iuf2",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iuf2c02",
@@ -17,16 +17,24 @@
             "tests": [
                 {
                     "in": "1E$&rT",
-                    "out": ".*ErT"
+                    "out": ".*: ErT"
+                },
+                {
+                    "in": "R3yw!",
+                    "out": ".*: Ryw"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "iuf2c03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iuf2c04",
@@ -36,10 +44,17 @@
             "tests": [
                 {
                     "in": "cabbage",
-                    "out": ".*\n1\n4\n6"
+                    "out": ".*:\n1\n4\n6"
+                },
+                {
+                    "in": "sound",
+                    "out": ".*:\n1\n2"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

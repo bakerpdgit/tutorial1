@@ -1,5 +1,5 @@
 {
-	"name": "Review exercises set A",
+    "name": "Review exercises set A",
     "id": "resa",
     "children": [
         {
@@ -12,7 +12,11 @@
                     "in": "",
                     "out": "hello"
                 }
-            ]
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resac02",
@@ -22,9 +26,17 @@
             "tests": [
                 {
                     "in": "",
-                    "out": ".*24.4"
+                    "out": [
+                        {
+                            "pattern": "(^|[^0-9.])24\\.4\\s*$"
+                        }
+                    ]
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resac03",
@@ -34,9 +46,17 @@
             "tests": [
                 {
                     "in": "16",
-                    "out": ".*60.8"
+                    "out": ".*? 60.8"
+                },
+                {
+                    "in": "100",
+                    "out": ".*? 212.0"
                 }
-            ]
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resac04",
@@ -46,11 +66,45 @@
             "tests": [
                 {
                     "in": "3\n4",
-                    "out": ".*81"
+                    "out": [
+                        {
+                            "pattern": "(^|[^0-9.])81\\s*$"
+                        }
+                    ]
+                },
+                {
+                    "in": "2\n10",
+                    "out": [
+                        {
+                            "pattern": "(^|[^0-9.])1024\\s*$"
+                        }
+                    ]
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "resac05",
+            "name": "Ex. 5 (task)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "tests": [
+                {
+                    "in": "7",
+                    "out": ".*tokens left: 3\nany left: True"
+                },
+                {
+                    "in": "4",
+                    "out": ".*tokens left: 0\nany left: False"
+                }
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-
-

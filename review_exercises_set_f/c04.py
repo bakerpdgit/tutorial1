@@ -1,11 +1,16 @@
+# CONSTANTS
 HEADER = "+------------------+"
-LAYOUT = "|{0:_18}|"
+LAYOUT = "|{:____18}|"
 
-names = input("enter comma separated names: ").split(",")
+# GLOBAL VARIABLES
+entry = ""
+names = []
+
+# MAIN
+entry = input("enter comma separated names: ")
+names = entry.strip(____).split(",")
 
 print(HEADER)
-
-for name in _____:
-  print(LAYOUT.format(___.up___()))
-	
+for name in ____:
+    print(LAYOUT.format(name.____()))
 print(HEADER)

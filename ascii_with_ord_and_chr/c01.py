@@ -1,11 +1,15 @@
-chr1 = 'A'
-chr2 = 'a'
-chr3 = '&'
+# GLOBAL VARIABLES
+char1 = "A"
+char2 = "a"
+char3 = "&"
+next_code = 0
+next_char = ""
 
-print(chr1, "has code", ord(chr1))
-print(chr2, "has code", ord(chr2))
-print(chr3, "has code", ord(chr3))
+# MAIN
+print(char1, "has code", ord(char1))
+print(char2, "has code", ord(char2))
+print(char3, "has code", ord(char3))
 
-nextCode = ord(chr1) + 1
-nextCharacter = chr(nextCode)
-print(nextCharacter, "is next in ASCII after", chr1)
+next_code = ord(char1) + 1
+next_char = chr(next_code)
+print(next_char, "is next in ASCII after", char1)

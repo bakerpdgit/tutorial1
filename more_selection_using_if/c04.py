@@ -1,9 +1,13 @@
+# GLOBAL VARIABLES
+num = 0
+
+# MAIN
 num = int(input("enter a positive whole number: "))
 if num > 0:
-  print("positive")
+    print("positive")
 elif num > 10:
-  print("above ten")
+    print("above ten")
 elif num > 20:
-  print("above twenty")
+    print("above twenty")
 else:
-  print("positive only please")
+    print("positive only please")

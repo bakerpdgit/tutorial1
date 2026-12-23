@@ -1,7 +1,14 @@
+# CONSTANTS
 LBS_IN_STONE = 14
-LAYOUT = "that weight is {0} stone and {1} lbs"
+LAYOUT = "that weight is {} stone and {} lbs"
 
-weight_in_lbs = int(input("enter weight in lbs: "))
-stone = ___________ // ___________
-lbs = ___________ % ___________
+# GLOBAL VARIABLES
+weight = 0
+stone = 0
+lbs = 0
+
+# MAIN
+weight = int(input("enter weight in lbs: "))
+stone = ____
+lbs = ____
 print(LAYOUT.format(stone, lbs))

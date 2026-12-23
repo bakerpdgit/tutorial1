@@ -1,5 +1,5 @@
 {
-	"name": "Iteration using for part 1",
+    "name": "Iteration using for part 1",
     "id": "iuf1",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iuf1c02",
@@ -17,29 +17,40 @@
             "tests": [
                 {
                     "in": "",
-                    "out": ".*10\n12\n14\n16\n18\n20"
+                    "out": "10\n12\n14\n16\n18\n20"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "iuf1c03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iuf1c04",
-            "name": "Ex. 4 (task)",
+            "name": "Ex. 4 (task, beyond PLS)",
             "guide": "c04.md",
             "py": "c04.py",
             "tests": [
                 {
                     "in": "3\n2\n4\n1\n6",
-                    "out": ".*16"
+                    "out": ".*next number: 16"
+                },
+                {
+                    "in": "10\n0\n0\n0\n5",
+                    "out": ".*next number: 15"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

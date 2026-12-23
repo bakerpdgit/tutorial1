@@ -1,5 +1,5 @@
 {
-	"name": "Variable types and converting",
+    "name": "Variable types and converting",
     "id": "vtac",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "vtacc02",
@@ -19,14 +19,18 @@
                     "in": "",
                     "out": "7 + 4 = 11"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "vtacc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "vtacc04",
@@ -37,9 +41,23 @@
                 {
                     "in": "1.2\n2.4",
                     "out": ".*adding before converting gives 1.22.4\nadding after converting gives 3.5999999999999996"
+                },
+                {
+                    "in": "0.5\n4",
+                    "out": ".*adding before converting gives 0.54\nadding after converting gives 4.5"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "vtacc05",
+            "name": "Ex. 5 (example)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "isExample": "True"
+        }
     ]
 }
-

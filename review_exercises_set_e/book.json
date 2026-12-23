@@ -1,18 +1,26 @@
 {
-	"name": "Review exercises set E",
+    "name": "Review exercises set E",
     "id": "rese",
     "children": [
         {
             "id": "resec01",
-            "name": "Ex. 1 (example)",
+            "name": "Ex. 1 (task)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"tests": [
+            "tests": [
                 {
                     "in": "happy",
                     "out": ".*an anagram is pyhpa"
+                },
+                {
+                    "in": "stone",
+                    "out": ".*an anagram is oesnt"
                 }
-            ]
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resec02",
@@ -24,19 +32,31 @@
                     "in": "emily,phil,mark,rob",
                     "out": ".*after emily has had a go, the order will be ['phil', 'mark', 'rob', 'emily']"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resec03",
-            "name": "Ex. 3 (example)",
+            "name": "Ex. 3 (task)",
             "guide": "c03.md",
             "py": "c03.py",
-			"tests": [
+            "tests": [
                 {
                     "in": "100",
                     "out": ".*Converting 100 British pounds will give 9600 Indian rupees but converting 9600 rupees back at the end of the holiday would only give 75 pounds because we have different BUY/SELL rates"
+                },
+                {
+                    "in": "8",
+                    "out": ".*Converting 8 British pounds will give 768 Indian rupees but converting 768 rupees back at the end of the holiday would only give 6 pounds because we have different BUY/SELL rates"
                 }
-            ]
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resec04",
@@ -48,8 +68,11 @@
                     "in": "cricket\nend\nrugby\n1\ntennis\nend\nstop",
                     "out": ".*your sports list is ['rugby', 'cricket', 'tennis']"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

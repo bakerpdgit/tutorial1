@@ -1,12 +1,20 @@
-MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+# CONSTANTS
+MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN",
+          "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 
-def addSomeMonths(currMonth):
-  monthIndex = MONTHS.index(currMonth)
-  add = int(input("jump how many months?"))
-  monthIndex = (monthIndex + ___) % ___(______)
-  return MONTHS[__________]	
+# GLOBAL VARIABLES
+to_add = 0
+position = 0
 
-currMonth = "JAN"
-newMonth = addSomeMonths(_________)
+# SUBPROGRAMS
+def add_months(p_position, p_to_add):
+    # local variables
+    new_position = 0
 
-print("the new month is:", ________)
+    new_position = (p_position + ____) % ____
+    return ____
+
+# MAIN
+to_add = int(input("starting from JAN, jump how many months? "))
+position = add_months(____)
+print("the new month is:", MONTHS[____])

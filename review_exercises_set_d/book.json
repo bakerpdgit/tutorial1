@@ -1,5 +1,5 @@
 {
-	"name": "Review exercises set D",
+    "name": "Review exercises set D",
     "id": "resd",
     "children": [
         {
@@ -10,13 +10,17 @@
             "tests": [
                 {
                     "in": "17\n4",
-                    "out": ".*17\n13\n9\n5\n1"
+                    "out": ".*: 17\n13\n9\n5\n1"
                 },
                 {
                     "in": "12\n2",
-                    "out": ".*12\n10\n8\n6\n4\n2"
-                }                
-            ]
+                    "out": ".*: 12\n10\n8\n6\n4\n2"
+                }
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resdc02",
@@ -26,29 +30,41 @@
             "tests": [
                 {
                     "in": "castles",
-                    "out": ".*cases"
+                    "out": ".*: cases"
+                },
+                {
+                    "in": "freckled",
+                    "out": ".*: freed"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resdc03",
-            "name": "Ex. 3 (task)",
+            "name": "Ex. 3 (task, beyond PLS)",
             "guide": "c03.md",
             "py": "c03.py",
             "tests": [
                 {
                     "in": "basket\n1",
-                    "out": ".*b"
+                    "out": ".*: b"
                 },
                 {
                     "in": "rattle\n3",
-                    "out": ".*rat"
+                    "out": ".*: rat"
                 },
                 {
-                    "in": "SNACK\n2",
-                    "out": ".*SN"
-                }                   
-            ]
+                    "in": "SNACK\n7\n2",
+                    "out": ".*: SN"
+                }
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resdc04",
@@ -58,18 +74,21 @@
             "tests": [
                 {
                     "in": "Rat",
-                    "out": ".*rAT"
+                    "out": ".*: rAT"
                 },
                 {
                     "in": "rAT",
-                    "out": ".*Rat"
+                    "out": ".*: Rat"
                 },
                 {
                     "in": "SnAkE",
-                    "out": ".*sNaKe"
-                }                                
-            ]
-        }	
+                    "out": ".*: sNaKe"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

@@ -1,15 +1,18 @@
-stationary = ['pencil', 'protractor', 'pen', 'ruler', 'scissors', 'stapler']
-
-print(stationary)
-choice = input("enter an item to remove:")
-
+# GLOBAL VARIABLES
+stationery = ["pencil", "protractor", "pen", "ruler", "scissors", "stapler"]
+choice = ""
 found = False
 index = 0
 
-while not found and index < len(__________):
-  if stationary[_____] == ______:
-    del stationary[_____]
-    found = True
-  index += 1
+# MAIN
+print(stationery)
+choice = input("enter an item to remove: ")
 
-print("your final list is", stationary)
+# search until it is found or there is nothing left to check
+while (not found) and (index < len(____)):
+    if stationery[____] == ____:
+        del stationery[____]
+        found = True
+    index = index + 1
+
+print("your final list is", stationery)

@@ -1,13 +1,13 @@
 {
-	"name": "List appending and removing",
-    "id": "laar",
+    "name": "Mathematical functions",
+    "id": "mf",
     "children": [
         {
             "id": "mf01",
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "mf02",
@@ -17,24 +17,28 @@
             "tests": [
                 {
                     "in": "2.81,3.15,7.14,-4.65,1.08,-7.54,6.83,4.65,0.75,-3.56,9.26,-8.07\n1",
-                    "out": ".*18"
+                    "out": ".*: 18"
                 },
-				{
+                {
                     "in": "2.81,3.15,7.14,-4.65,1.08,-7.54,6.83,4.65,0.75,-3.56,9.26,-8.07\n2",
-                    "out": ".*6"
+                    "out": ".*: 6"
                 },
-				{
+                {
                     "in": "2.81,3.15,7.14,-4.65,1.08,-7.54,6.83,4.65,0.75,-3.56,9.26,-8.07\n3",
-                    "out": ".*11"
+                    "out": ".*: 11"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "mf03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "mf04",
@@ -44,14 +48,37 @@
             "tests": [
                 {
                     "in": "65",
-                    "out": ".*32.25"
+                    "out": ".*perimeter: 32.25"
                 },
-{
+                {
                     "in": "42.1",
-                    "out": ".*25.95"
-                }				
-            ]
-        }	
+                    "out": ".*perimeter: 25.95"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "mf05",
+            "name": "Ex. 5 (task)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "tests": [
+                {
+                    "in": "3",
+                    "out": ".*area 28.3 square metres, tins needed: 3"
+                },
+                {
+                    "in": "4.5",
+                    "out": ".*area 63.6 square metres, tins needed: 7"
+                }
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

@@ -1,4 +1,7 @@
-txt = "{}"
-while len(txt) ________
-  print(txt)
-  txt = txt + ____
+# GLOBAL VARIABLES
+text = "{}"
+
+# MAIN
+while len(text) ____:
+    print(text)
+    text = text + ____

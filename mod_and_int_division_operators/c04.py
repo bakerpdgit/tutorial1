@@ -1,13 +1,15 @@
+# CONSTANTS
 DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"]
+LAYOUT = "The current day is now {}"
 
-curr_day = "WED"
-days_to_add = 1
+# GLOBAL VARIABLES
+position = 3
+to_add = 0
 
-while days_to_add > 0:
-  print("The current day is now", curr_day)
-  days_to_add = int(input("enter num. of days to add on or 0 to quit: "))
-  if days_to_add > 0:
-    curr_pos = DAYS.index(_____________)
-    curr_pos += _____________
-    curr_pos = curr_pos % len(______)
-    curr_day = DAYS[__________]
+# MAIN
+print(LAYOUT.format(DAYS[position]))
+to_add = int(input("enter num. of days to add on or 0 to quit: "))
+while to_add > 0:
+    position = (position + ____) % len(____)
+    print(LAYOUT.format(DAYS[____]))
+    to_add = int(input("enter num. of days to add on or 0 to quit: "))

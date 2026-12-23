@@ -1,5 +1,5 @@
 {
-	"name": "More file read-write",
+    "name": "More file read-write",
     "id": "mfrw",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "mfrw02",
@@ -18,22 +18,26 @@
                 {
                     "in": "",
                     "out": ".*adding the numbers in the file gives: 36"
-                }		
-			],
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            },
             "additionalFiles": [
-              {
-                "filename": "nums.txt",
-                "visible": false
-              }
-            ] 		
+                {
+                    "filename": "nums.txt",
+                    "visible": false
+                }
+            ]
         },
         {
             "id": "mfrw03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-            "isExample": "True"			
-        },		
+            "isExample": "True"
+        },
         {
             "id": "mfrw04",
             "name": "Ex. 4 (task)",
@@ -43,16 +47,18 @@
                 {
                     "in": "Trevor\nTerry\nTammy",
                     "out": ".*Amy\nColin\nAnne\nJoshua\nTrevor\nTerry\nTammy"
-                }				
-			],
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            },
             "additionalFiles": [
-              {
-                "filename": "names.txt",
-                "visible": false
-              }
-            ] 			
-        }	
+                {
+                    "filename": "names.txt",
+                    "visible": false
+                }
+            ]
+        }
     ]
 }
-
-

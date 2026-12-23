@@ -1,5 +1,5 @@
 {
-	"name": "Mathematical operators",
+    "name": "Mathematical operators",
     "id": "mathematical_operators",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "MOc02",
@@ -19,14 +19,18 @@
                     "in": "",
                     "out": "7 * 4 = 28"
                 }
-            ]			
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "MOc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "MOc04",
@@ -38,7 +42,11 @@
                     "in": "",
                     "out": "Answers: 125 8 1"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

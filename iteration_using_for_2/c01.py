@@ -1,4 +1,8 @@
+# GLOBAL VARIABLES
+word = ""
+
+# MAIN
 word = input("enter a word: ")
 print("here are the characters from the word...")
-for ch in word:
-  print(ch)
+for letter in word:
+    print(letter)

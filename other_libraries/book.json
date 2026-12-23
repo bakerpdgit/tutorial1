@@ -1,5 +1,5 @@
 {
-	"name": "Other libraries",
+    "name": "Random and time libraries",
     "id": "ol",
     "children": [
         {
@@ -7,29 +7,90 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
+        },
+        {
+            "id": "ol05",
+            "name": "Ex. 2 (task)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "tests": [
+                {
+                    "in": "3",
+                    "out": [
+                        {
+                            "pattern": "3\\n2\\n1\\nlift off!\\s*$"
+                        },
+                        {
+                            "typ": "c+",
+                            "pattern": "time\\.sleep\\("
+                        }
+                    ]
+                },
+                {
+                    "in": "5",
+                    "out": [
+                        {
+                            "pattern": "5\\n4\\n3\\n2\\n1\\nlift off!\\s*$"
+                        }
+                    ]
+                }
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "ol02",
-            "name": "Ex. 2 (example)",
+            "name": "Ex. 3 (example)",
             "guide": "./c02.md",
             "py": "./c02.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
-            "id": "ol03",
-            "name": "Ex. 3 (example)",
-            "guide": "./c03.md",
-            "py": "./c03.py",
-			"isExample": "True"
-        },
-        {
-            "id": "ol04",
+            "id": "ol06",
             "name": "Ex. 4 (example)",
-            "guide": "./c04.md",
-            "py": "./c04.py",
-			"isExample": "True"
-        }	
+            "guide": "c06.md",
+            "py": "c06.py",
+            "isExample": "True"
+        },
+        {
+            "id": "ol07",
+            "name": "Ex. 5 (task)",
+            "guide": "c07.md",
+            "py": "c07.py",
+            "tests": [
+                {
+                    "in": "",
+                    "out": [
+                        {
+                            "typ": "s+",
+                            "statement": "[roll_die() for n in range(200)]",
+                            "pattern": "^\\[[1-6](, [1-6])*\\]$"
+                        },
+                        {
+                            "typ": "s+",
+                            "statement": "[roll_die() for n in range(200)]",
+                            "pattern": "1.*6|6.*1"
+                        },
+                        {
+                            "typ": "s+",
+                            "statement": "[int(get_bonus() * 10) for n in range(300)]",
+                            "pattern": "^\\[1?[0-9](, 1?[0-9])*\\]$"
+                        },
+                        {
+                            "typ": "s+",
+                            "statement": "[int(get_bonus()) for n in range(200)]",
+                            "pattern": "0.*1|1.*0"
+                        }
+                    ]
+                }
+            ],
+            "sol": {
+                "file": "c07_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

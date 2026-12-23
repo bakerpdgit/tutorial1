@@ -1,5 +1,5 @@
 {
-	"name": "Review exercises set F",
+    "name": "Review exercises set F",
     "id": "resf",
     "children": [
         {
@@ -12,7 +12,11 @@
                     "in": "pear,orange,banana,apple",
                     "out": ".*1)PEAR\n2)ORANGE\n3)BANANA\n4)APPLE"
                 }
-			]
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resfc02",
@@ -27,8 +31,12 @@
                 {
                     "in": "14.4",
                     "out": ".*+----------+----------+\n|   ITEM   |  WEIGHT  |\n+----------+----------+\n|  table   |   18.8   |\n| cabinet  |   32.1   |"
-                }			
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resfc03",
@@ -40,11 +48,15 @@
                     "in": "red and blue and yellow",
                     "out": ".*the second time and occurs is at index 13"
                 },
-				{
+                {
                     "in": "yellow and orange and green",
                     "out": ".*the second time and occurs is at index 18"
-                }				
-			]
+                }
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "resfc04",
@@ -57,12 +69,14 @@
                     "out": ".*+------------------+\n|MARK              |\n|ANYA              |\n|ELISHA            |\n|TERRY             |\n+------------------+"
                 },
                 {
-                    "in": "Trevor,Toni",
+                    "in": "Trevor,Toni,",
                     "out": ".*+------------------+\n|TREVOR            |\n|TONI              |\n+------------------+"
-                }				
-            ]
-        }	
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-
-

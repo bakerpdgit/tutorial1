@@ -1,23 +1,20 @@
+# CONSTANTS
+LAYOUT = "|{:^12}|"
+
+# SUBPROGRAMS
 def terminator():
-  print("+------------+")
+    print("+------------+")
 
 def report_divider():
-  print("+~~~~~~~~~~~~+")
+    print("+~~~~~~~~~~~~+")
 
+# MAIN
 terminator()
-
-print("|{0:^12}|".format("Jane"))
-
+print(LAYOUT.format("Jane"))
 report_divider()
-
-print("|{0:^12}|".format("Craig"))
-
-# add a call to the report_divider procedure here
-
-print("|{0:^12}|".format("Margaret"))
-
-# add a call to the report_divider procedure here
-
-print("|{0:^12}|".format("Jonathan"))
-
+print(LAYOUT.format("Craig"))
+# call the report_divider procedure here
+print(LAYOUT.format("Margaret"))
+# call the report_divider procedure here
+print(LAYOUT.format("Jonathan"))
 terminator()

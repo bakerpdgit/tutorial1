@@ -1,5 +1,5 @@
 {
-	"name": "More selection using if",
+    "name": "More selection using if",
     "id": "msui",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "msuic02",
@@ -30,15 +30,19 @@
                 {
                     "in": "4",
                     "out": ".*choice not recognised\ngoodbye"
-                }				
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "msuic03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "msuic04",
@@ -58,12 +62,43 @@
                     "in": "5",
                     "out": ".*positive"
                 },
-				                {
+                {
                     "in": "0",
                     "out": ".*positive only please"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "msuic05",
+            "name": "Ex. 5 (task)",
+            "guide": "c05.md",
+            "py": "c05.py",
+            "tests": [
+                {
+                    "in": "3\nn",
+                    "out": ".*free entry"
+                },
+                {
+                    "in": "70\ny",
+                    "out": ".*free entry"
+                },
+                {
+                    "in": "70\nn",
+                    "out": ".*full price"
+                },
+                {
+                    "in": "30\ny",
+                    "out": ".*member price"
+                }
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

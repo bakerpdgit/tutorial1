@@ -1,26 +1,32 @@
-# not a great data format but sometimes we have to deal with it!
-results = ["Jasmine", 37, "Mark", 26, "Antoin", 51, "Emily", 47]
-LINE_LAYOUT = "{0}{1},{2}"
+# CONSTANTS
+LINE_LAYOUT = "{},{}"
 
+# GLOBAL VARIABLES
+results = [["Jasmine", 37], ["Mark", 26], ["Antoin", 51]]
 prefix = ""
-file = open("pythag.txt", "w")
-for idx in range(0, len(results), 2):
-  line = LINE_LAYOUT.format(prefix, results[idx], results[idx+1])
-  file.write(line)
-  prefix = "\n"
+name = ""
+score = 0
+
+# MAIN
+file = open("scores.txt", "w")
+for result in results:
+    file.write(prefix + LINE_LAYOUT.format(result[0], result[1]))
+    prefix = "\n"
+
 file.close()
 
-# Now add one more name and score
+
+# now add one more name and score
 name = input("new name: ")
 score = int(input("new score: "))
-
-file = open("pythag.txt", "a")
-line = LINE_LAYOUT.format(prefix, name, score)
-file.write(line)
+file = open("scores.txt", "a")
+file.write(prefix + LINE_LAYOUT.format(name, score))
 file.close()
 
-# Let's check they are all here:
-file = open("pythag.txt", "r")
+
+# check that they are all there
+file = open("scores.txt", "r")
 for line in file:
-  print(line.strip())
+    print(line.strip())
+
 file.close()

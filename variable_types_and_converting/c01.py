@@ -1,6 +1,9 @@
-a = "5"
-b = "7"
-c = 5
-d = 7
-print(a + b)
-print(c + d)
+# GLOBAL VARIABLES
+text1 = "5"
+text2 = "7"
+num1 = 5
+num2 = 7
+
+# MAIN
+print(text1 + text2)
+print(num1 + num2)

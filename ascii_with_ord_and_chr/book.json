@@ -1,5 +1,5 @@
 {
-	"name": "ASCII with ord and chr",
+    "name": "ASCII with ord and chr",
     "id": "awoac",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "awoacc02",
@@ -22,15 +22,19 @@
                 {
                     "in": "Z",
                     "out": ".*using my ASCII machine I have crunched it into the letter: z"
-                }		
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "awoacc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "awoacc04",
@@ -41,8 +45,16 @@
                 {
                     "in": "5\nZebra Joe Rocks",
                     "out": ".*EJGWFOTJWTHPX"
+                },
+                {
+                    "in": "1\nxyz",
+                    "out": ".*YZA"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

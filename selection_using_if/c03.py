@@ -1,8 +1,12 @@
+# GLOBAL VARIABLES
+num = 0
+
+# MAIN
 num = int(input("enter a whole number: "))
 if num < 1000:
-  print("quite small I think")
+    print("quite small I think")
 else:
-  print("you've gone large!")
-  print("I'm impressed.")
-	
+    print("you've gone large!")
+    print("I'm impressed.")
+
 print("thanks for playing")

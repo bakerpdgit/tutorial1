@@ -1,5 +1,5 @@
 {
-	"name": "More string methods & formatting",
+    "name": "More string methods and formatting",
     "id": "msm&f",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "msm&fc02",
@@ -19,41 +19,76 @@
                     "in": "apple",
                     "out": ".*the next letter after your first x is\nimpossible"
                 },
-				{
+                {
                     "in": "fox",
                     "out": ".*the next letter after your first x is\nimpossible"
                 },
-				{
+                {
                     "in": "foxes",
                     "out": ".*the next letter after your first x is\ne"
-                }				
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "msm&fc06",
+            "name": "Ex. 3 (example)",
+            "guide": "c06.md",
+            "py": "c06.py",
+            "isExample": "True"
         },
         {
             "id": "msm&fc03",
-            "name": "Ex. 3 (example)",
+            "name": "Ex. 4 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "msm&fc04",
-            "name": "Ex. 4 (example)",
+            "name": "Ex. 5 (example)",
             "guide": "c04.md",
             "py": "c04.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "msm&fc05",
-            "name": "Ex. 5 (task)",
+            "name": "Ex. 6 (task)",
             "guide": "c05.md",
             "py": "c05.py",
             "tests": [
                 {
                     "in": "3\n7",
                     "out": ".*+----------+\n|     0.429|\n+----------+"
+                },
+                {
+                    "in": "250\n4",
+                    "out": ".*+----------+\n|    62.500|\n+----------+"
                 }
-            ]
-        }		
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "msm&fc07",
+            "name": "Ex. 7 (task)",
+            "guide": "c07.md",
+            "py": "c07.py",
+            "tests": [
+                {
+                    "in": "",
+                    "out": "Place        Change\nLeeds          +3.5\nBristol        -0.8\nCardiff       +12.0"
+                }
+            ],
+            "sol": {
+                "file": "c07_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

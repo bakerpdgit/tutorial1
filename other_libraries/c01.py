@@ -1,9 +1,12 @@
+# LIBRARY IMPORTS
 import time
 
-num = int(input("enter a number for me to count up to: "))
+# GLOBAL VARIABLES
+limit = 0
 
-print("ok, here I go, press ctrl-c if you want to quit me!")
-
-for count in range(1, num + 1):
-  time.sleep(1)
-  print(count)
+# MAIN
+limit = int(input("enter a number for me to count up to: "))
+print("ok, here I go!")
+for count in range(1, limit + 1):
+    time.sleep(1)
+    print(count)

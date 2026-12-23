@@ -1,8 +1,13 @@
-phrase = input("tell me a fact about an animal you like: ")
-if "DOG" in phrase.upper():
-  print("I like to hear dog facts")
-elif "CAT" in phrase.upper():
-  print("I like to hear cat facts")
-elif 
+# GLOBAL VARIABLES
+phrase = ""
 
-elif
+# MAIN
+phrase = input("tell me a fact about an animal you like: ").upper()
+if "DOG" in phrase:
+    print("I like to hear dog facts")
+elif "CAT" in phrase:
+    print("I like to hear cat facts")
+elif ____
+    ____
+elif ____
+    ____

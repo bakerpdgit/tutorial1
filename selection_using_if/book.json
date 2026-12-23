@@ -1,5 +1,5 @@
 {
-	"name": "Selection using if",
+    "name": "Selection using if",
     "id": "sui",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "suic02",
@@ -17,20 +17,24 @@
             "tests": [
                 {
                     "in": "orange",
-                    "out": ".*thanks for playing"
+                    "out": ".*: thanks for playing"
                 },
                 {
                     "in": "apple",
-                    "out": ".*correct\nthanks for playing"
-                }				
-			]				
+                    "out": ".*: correct\nthanks for playing"
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "suic03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "suic04",
@@ -40,13 +44,17 @@
             "tests": [
                 {
                     "in": "orange",
-                    "out": ".*incorrect\nthanks for playing"
+                    "out": ".*: incorrect\nthanks for playing"
                 },
                 {
                     "in": "apple",
-                    "out": ".*correct\nthanks for playing"
-                }				
-            ]
-        }	
+                    "out": ".*: correct\nthanks for playing"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

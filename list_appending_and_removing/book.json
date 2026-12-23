@@ -1,5 +1,5 @@
 {
-	"name": "List appending and removing",
+    "name": "List appending and removing",
     "id": "laar",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "laarc02",
@@ -19,14 +19,18 @@
                     "in": "blue\nred\nyellow",
                     "out": ".*your ordered colours list is ['blue', 'yellow', 'red']"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "laarc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "laarc04",
@@ -38,12 +42,19 @@
                     "in": "ruler",
                     "out": ".*\n.*['pencil', 'protractor', 'pen', 'scissors', 'stapler']"
                 },
-{
+                {
                     "in": "pen",
                     "out": ".*\n.*['pencil', 'protractor', 'ruler', 'scissors', 'stapler']"
-                }				
-            ]
-        }	
+                },
+                {
+                    "in": "stapler",
+                    "out": ".*\n.*['pencil', 'protractor', 'pen', 'ruler', 'scissors']"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-

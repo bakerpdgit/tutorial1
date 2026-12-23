@@ -1,11 +1,15 @@
-day = input("enter a day of the week e.g. Monday: ")
-if day.lower() == "monday":
-  print("tomorrow is Tuesday")
-elif day.lower() == "tuesday":
-  print("tomorrow is Wednesday")
-elif day.lower() == "wednesday":
-  print("tomorrow is Thursday")
-elif day.lower() == "thursday":
-  print("tomorrow is Friday")  
+# GLOBAL VARIABLES
+day = ""
+
+# MAIN
+day = input("enter a day of the week e.g. Monday: ").lower()
+if day == "monday":
+    print("tomorrow is Tuesday")
+elif day == "tuesday":
+    print("tomorrow is Wednesday")
+elif day == "wednesday":
+    print("tomorrow is Thursday")
+elif day == "thursday":
+    print("tomorrow is Friday")
 else:
-  print("I don't know that day")
+    print("I don't know that day")

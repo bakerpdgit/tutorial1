@@ -1,4 +1,8 @@
+# GLOBAL VARIABLES
+num = 0
+
+# MAIN
 num = int(input("enter a whole number to start: "))
-while num <= ________
-  print(num)
-  num = ___ ** 2
+while num <= ____:
+    print(num)
+    num = ____ ** 2

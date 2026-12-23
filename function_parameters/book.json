@@ -1,5 +1,5 @@
 {
-	"name": "Function parameters",
+    "name": "Function parameters",
     "id": "fp",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "fpc02",
@@ -22,15 +22,19 @@
                 {
                     "in": "Marjee\ninformal",
                     "out": ".*Hiya Marjee"
-                }				
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "fpc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "fpc04",
@@ -40,23 +44,25 @@
             "tests": [
                 {
                     "in": "3297",
-                    "out": ".*3"
+                    "out": ".*final result: 3"
                 },
                 {
                     "in": "3478112",
-                    "out": ".*8"
-                },
-                {
-                    "in": "3478112",
-                    "out": ".*8"
+                    "out": ".*final result: 8"
                 },
                 {
                     "in": "238546302174392",
-                    "out": ".*5"
-                }			
-            ]
-        }	
+                    "out": ".*final result: 5"
+                },
+                {
+                    "in": "7",
+                    "out": ".*final result: 7"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
-
-

@@ -1,5 +1,5 @@
 {
-	"name": "Outputs and inputs",
+    "name": "Outputs and inputs",
     "id": "outputs_and_inputs",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "OIc02",
@@ -19,14 +19,18 @@
                     "in": "",
                     "out": "life is good"
                 }
-            ]			
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "OIc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "OIc04",
@@ -37,8 +41,16 @@
                 {
                     "in": "Fred\nBloggs",
                     "out": ".*your full name is Fred Bloggs"
+                },
+                {
+                    "in": "Ada\nLovelace",
+                    "out": ".*your full name is Ada Lovelace"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

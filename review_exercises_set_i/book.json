@@ -1,0 +1,94 @@
+{
+    "name": "Review exercises set I",
+    "id": "resi",
+    "children": [
+        {
+            "id": "reshc03",
+            "name": "Ex. 1 (task)",
+            "guide": "c03.md",
+            "py": "c03.py",
+            "tests": [
+                {
+                    "in": "",
+                    "out": ".*count of lines containing only digits: 6"
+                }
+            ],
+            "sol": {
+                "file": "c03_sol.py",
+                "showSolution": false
+            },
+            "additionalFiles": [
+                {
+                    "filename": "chars.txt",
+                    "visible": false
+                }
+            ]
+        },
+        {
+            "id": "reshc04",
+            "name": "Ex. 2 (task)",
+            "guide": "c04.md",
+            "py": "c04.py",
+            "tests": [
+                {
+                    "in": "Freddy",
+                    "out": ".*70\n114\n101\n100\n100\n121"
+                },
+                {
+                    "in": "Sammy",
+                    "out": ".*83\n97\n109\n109\n121"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "resic01",
+            "name": "Ex. 3 (task)",
+            "guide": "c01.md",
+            "py": "c01.py",
+            "tests": [
+                {
+                    "in": "0",
+                    "out": ".*late books: 2, total fine: £3.00"
+                },
+                {
+                    "in": "1",
+                    "out": ".*late books: 3, total fine: £4.50"
+                },
+                {
+                    "in": "10",
+                    "out": ".*late books: 4, total fine: £6.00"
+                }
+            ],
+            "sol": {
+                "file": "c01_sol.py",
+                "showSolution": false
+            }
+        },
+        {
+            "id": "resic02",
+            "name": "Ex. 4 (task)",
+            "guide": "c02.md",
+            "py": "c02.py",
+            "tests": [
+                {
+                    "in": "",
+                    "out": "wettest month: Oct with 91.2 mm\naverage: 57.6 mm"
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            },
+            "additionalFiles": [
+                {
+                    "filename": "rainfall.csv",
+                    "visible": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,10 +1,15 @@
-def double_me(num):
-  return num * 2
+# GLOBAL VARIABLES
+current = 0
+repeats = 0
 
+# SUBPROGRAMS
+def double_me(p_num):
+    return p_num * 2
+
+# MAIN
 current = int(input("starting whole number: "))
-repeat_count = int(input("double how many times: "))
-
-for count in range(repeat_count):
-  current = double_me(current)
+repeats = int(input("double how many times: "))
+for count in range(repeats):
+    current = double_me(current)
 
 print("result:", current)

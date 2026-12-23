@@ -1,8 +1,15 @@
+# GLOBAL VARIABLES
+word = ""
+choice = ""
+num = 0
+
+# MAIN
 word = input("enter a word: ")
+
 while True:
-  numChoice = input("enter a number 1, 2 or 3: ")
-  if numChoice in "123":
-    _____
-num = int(_________)
-result = word[:___]
-print(result)
+    choice = input("enter a number 1, 2 or 3: ")
+    if (choice == "1") or (choice == "2") or (choice == "3"):
+        ____
+
+num = int(____)
+print(word[:____])

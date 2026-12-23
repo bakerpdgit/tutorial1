@@ -1,5 +1,5 @@
 {
-	"name": "Iterating over lists",
+    "name": "Iterating over lists",
     "id": "iol",
     "children": [
         {
@@ -7,11 +7,11 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iolc02",
-            "name": "Ex. 2 (task)",
+            "name": "Ex. 2 (task, beyond PLS)",
             "guide": "c02.md",
             "py": "c02.py",
             "tests": [
@@ -19,14 +19,18 @@
                     "in": "",
                     "out": ".*\n.*\nr o p i.*"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "iolc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "iolc04",
@@ -36,13 +40,21 @@
             "tests": [
                 {
                     "in": "a,x,x,b,x,y,x",
-                    "out": ".*3"
+                    "out": ".*: 3"
                 },
                 {
                     "in": "x,m,x,y,x,t,x,y,x,k",
-                    "out": ".*3"
-                }		
-            ]
-        }	
+                    "out": ".*: 3"
+                },
+                {
+                    "in": "x,y",
+                    "out": ".*: 0"
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

@@ -1,13 +1,22 @@
+# CONSTANTS
+LAYOUT = "{}{}{}"
+
+# GLOBAL VARIABLES
+tassel = ""
+body = ""
+
+# MAIN
 tassel = input("enter tassel character e.g. ~ : ")
 body = input("enter body character e.g. # : ")
 
-LAYOUT = "{0}{0}{0}"
-
+# top tassels
 for count in range(2):
-  print(LAYOUT.format(______))
+    print(LAYOUT.format(____))
 
+# main part of the scarf
 for count in range(8):
-  print(______.format(body))
+    print(____.format(body, body, body))
 
-for count in range(__):
-  print(LAYOUT.______(tassel))
+# bottom tassels
+for count in range(____):
+    print(LAYOUT.____(tassel, tassel, tassel))

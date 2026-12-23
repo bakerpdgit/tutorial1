@@ -1,0 +1,102 @@
+{
+    "name": "CSV files",
+    "id": "csv",
+    "children": [
+        {
+            "id": "csvc01",
+            "name": "Ex. 1 (example)",
+            "guide": "c01.md",
+            "py": "c01.py",
+            "isExample": "True",
+            "additionalFiles": [
+                {
+                    "filename": "athletes.csv",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "csvc02",
+            "name": "Ex. 2 (task)",
+            "guide": "c02.md",
+            "py": "c02.py",
+            "tests": [
+                {
+                    "in": "10",
+                    "out": ".*? Ruler 4\nStapler 9"
+                },
+                {
+                    "in": "5",
+                    "out": ".*? Ruler 4"
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            },
+            "additionalFiles": [
+                {
+                    "filename": "stock.csv",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "csvc03",
+            "name": "Ex. 3 (example)",
+            "guide": "c03.md",
+            "py": "c03.py",
+            "isExample": "True",
+            "additionalFiles": [
+                {
+                    "filename": "stock.csv",
+                    "visible": true
+                }
+            ]
+        },
+        {
+            "id": "csvc04",
+            "name": "Ex. 4 (task)",
+            "guide": "c04.md",
+            "py": "c04.py",
+            "tests": [
+                {
+                    "in": "11",
+                    "out": [
+                        {
+                            "pattern": "athletes who qualified: 2\\s*$"
+                        },
+                        {
+                            "typ": "f+",
+                            "filename": "qualified.csv",
+                            "pattern": "^name,seconds\\nAmara,10\\.92\\nIngrid,10\\.87(?![\\s\\S])"
+                        }
+                    ]
+                },
+                {
+                    "in": "11.05",
+                    "out": [
+                        {
+                            "pattern": "athletes who qualified: 3\\s*$"
+                        },
+                        {
+                            "typ": "f+",
+                            "filename": "qualified.csv",
+                            "pattern": "^name,seconds\\nAmara,10\\.92\\nChloe,11\\.05\\nIngrid,10\\.87(?![\\s\\S])"
+                        }
+                    ]
+                }
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            },
+            "additionalFiles": [
+                {
+                    "filename": "athletes.csv",
+                    "visible": true
+                }
+            ]
+        }
+    ]
+}

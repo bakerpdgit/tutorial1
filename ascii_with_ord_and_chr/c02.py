@@ -1,5 +1,10 @@
+# GLOBAL VARIABLES
+letter = ""
+code = 0
+lower_letter = ""
+
+# MAIN
 letter = input("enter a single upper-case character: ")
-code = ___(letter)
-lowercaseCode = code + __
-lowercaseLetter = ___(lowercaseCode)
-print("using my ASCII machine I have crunched it into the letter:", lowercaseLetter)
+code = ____(letter)
+lower_letter = ____(code + ____)
+print("using my ASCII machine I have crunched it into the letter:", lower_letter)

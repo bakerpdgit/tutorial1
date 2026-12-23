@@ -1,5 +1,5 @@
 {
-	"name": "String manipulation",
+    "name": "String manipulation",
     "id": "sm",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "smc02",
@@ -17,27 +17,42 @@
             "tests": [
                 {
                     "in": "horse",
-                    "out": ".*he"
+                    "out": ".*: he"
+                },
+                {
+                    "in": "at",
+                    "out": ".*: at"
                 }
-			]				
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "smc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
+        },
+        {
+            "id": "smc06",
+            "name": "Ex. 4 (example)",
+            "guide": "c06.md",
+            "py": "c06.py",
+            "isExample": "True"
         },
         {
             "id": "smc04",
-            "name": "Ex. 4 (example)",
+            "name": "Ex. 5 (example, beyond PLS)",
             "guide": "c04.md",
             "py": "c04.py",
-			"isExample": "True"
-        },		
+            "isExample": "True"
+        },
         {
             "id": "smc05",
-            "name": "Ex. 5 (task)",
+            "name": "Ex. 6 (task, beyond PLS)",
             "guide": "c05.md",
             "py": "c05.py",
             "tests": [
@@ -54,10 +69,14 @@
                     "out": ".*I like to hear elephant facts"
                 },
                 {
-                    "in": "zebra",
+                    "in": "a zebra has stripes",
                     "out": ".*I like to hear zebra facts"
-                }				
-            ]
-        }	
+                }
+            ],
+            "sol": {
+                "file": "c05_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }

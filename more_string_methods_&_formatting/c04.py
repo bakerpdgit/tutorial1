@@ -1,7 +1,15 @@
-import math
+# CONSTANTS
+HEADING_LAYOUT = "{:<10} {:>4} {:>8}"
+ROW_LAYOUT = "{:<10s} {:>4d} {:>+8.1f}"
+TABLE_WIDTH = 24
 
-print("the number pi to 4 decimal places is:")
+# GLOBAL VARIABLES
+cities = ["London", "Oslo", "Cairo"]
+days = [31, 28, 30]
+changes = [1.25, -3.5, 0.75]
 
-print("+------------+")
-print("|{0:>12.4f}|".format(math.pi))
-print("+------------+")
+# MAIN
+print(HEADING_LAYOUT.format("City", "Days", "Change"))
+print("=" * TABLE_WIDTH)
+for index in range(len(cities)):
+    print(ROW_LAYOUT.format(cities[index], days[index], changes[index]))

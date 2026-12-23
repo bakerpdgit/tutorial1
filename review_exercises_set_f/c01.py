@@ -1,6 +1,13 @@
-fruits = input("enter fruits comma separated: ").split(___)
-LAYOUT = "{0}){1}"
+# CONSTANTS
+LAYOUT = "{}){}"
+
+# GLOBAL VARIABLES
+fruits = []
+fruit = ""
+
+# MAIN
+fruits = input("enter fruits comma separated: ").split(____)
 
 for index in range(len(fruits)):
-  fruit = fruits[_____]
-  print(LAYOUT.format(index, _____.upper()))
+    fruit = fruits[____]
+    print(LAYOUT.format(____, ____.upper()))

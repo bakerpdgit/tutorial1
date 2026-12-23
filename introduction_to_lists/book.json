@@ -1,5 +1,5 @@
 {
-	"name": "Introduction to lists",
+    "name": "Introduction to lists",
     "id": "itl",
     "children": [
         {
@@ -7,7 +7,7 @@
             "name": "Ex. 1 (example)",
             "guide": "./c01.md",
             "py": "./c01.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "itlc02",
@@ -19,30 +19,42 @@
                     "in": "cat,fish,dog",
                     "out": ".*your first choice was cat"
                 },
-				{
+                {
                     "in": "frog,horse,crocodile",
                     "out": ".*your first choice was frog"
-                }				
-			]				
+                }
+            ],
+            "sol": {
+                "file": "c02_sol.py",
+                "showSolution": false
+            }
         },
         {
             "id": "itlc03",
             "name": "Ex. 3 (example)",
             "guide": "c03.md",
             "py": "c03.py",
-			"isExample": "True"
+            "isExample": "True"
         },
         {
             "id": "itlc04",
-            "name": "Ex. 4 (task)",
+            "name": "Ex. 4 (task, beyond PLS)",
             "guide": "c04.md",
             "py": "c04.py",
             "tests": [
                 {
                     "in": "Jamie,Neve,Naomi",
                     "out": ".*I've made a small change...\n['Jamie', 'Neve', 'Eddie']"
+                },
+                {
+                    "in": "Ali,Bo",
+                    "out": ".*I've made a small change...\n['Ali', 'Eddie']"
                 }
-            ]
-        }	
+            ],
+            "sol": {
+                "file": "c04_sol.py",
+                "showSolution": false
+            }
+        }
     ]
 }
